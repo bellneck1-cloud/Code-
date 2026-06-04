@@ -1,1 +1,1 @@
-# Tradeding Markdown file
+# Trading Markdown file
